@@ -1,0 +1,8 @@
+Resuma as principais características do fine-tuning LoRA em modelos de linguagem médicos.
+Como garantir a privacidade dos dados do paciente ao usar modelos de IA?
+Quais são as vantagens do processamento em lote para inferência médica?
+Explique o conceito de Low-Rank Adaptation e sua aplicação em TechMed.
+Como validar clinicamente um modelo de IA antes da implementação?
+Descreva as melhores práticas para fine-tuning de modelos em domínios sensíveis.
+Quais métricas são importantes para avaliar performance de modelos médicos?
+Como balancear latência e throughput em aplicações médicas críticas?

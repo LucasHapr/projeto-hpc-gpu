@@ -1,0 +1,10 @@
+Os dados médicos devem ser tratados com extrema confidencialidade e segurança.
+Algoritmos de machine learning podem auxiliar no diagnóstico precoce de doenças.
+Tecnologias de telemedicina estão revolucionando o acesso aos cuidados de saúde.
+A inteligência artificial promete acelerar a descoberta de novos medicamentos.
+Sistemas de monitoramento contínuo permitem cuidados preventivos personalizados.
+A interoperabilidade entre sistemas de saúde é crucial para o cuidado integrado.
+Fine-tuning de modelos permite adaptação para domínios médicos específicos.
+A privacidade do paciente deve ser preservada em todas as inovações tecnológicas.
+Modelos de IA devem ser validados clinicamente antes da implementação prática.
+Colaboração interdisciplinar entre médicos e engenheiros impulsiona inovações em saúde.
